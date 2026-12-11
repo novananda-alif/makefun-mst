@@ -1,0 +1,2 @@
+[![make.fun](https://make.fun/badge/u-hamsyh-minimum-spanning-tree-blitz-fastest-solver-0ebf78fa.svg)](https://make.fun) [![rank](https://make.fun/badge/u-hamsyh-minimum-spanning-tree-blitz-fastest-solver-0ebf78fa/novananda-alif/makefun-mst/rank.svg)](https://make.fun) [![reward](https://make.fun/badge/u-hamsyh-minimum-spanning-tree-blitz-fastest-solver-0ebf78fa/novananda-alif/makefun-mst/reward.svg)](https://make.fun)
+# mst
